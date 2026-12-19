@@ -1,0 +1,17 @@
+name: verdecam
+description: Monitoramento de câmeras leve, sem anúncios.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  media_kit: ^1.1.11
+  media_kit_video: ^1.2.5
+  media_kit_libs_video: ^1.0.5
+  flutter_secure_storage: ^9.2.2
+  gal: ^2.3.0
+  path_provider: ^2.1.4
+flutter:
+  uses-material-design: true
